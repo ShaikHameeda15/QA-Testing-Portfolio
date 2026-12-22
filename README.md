@@ -23,12 +23,10 @@ This repository showcases my manual testing documentation and QA testing experie
 - Regression Testing
 - Functional Testing
 - Positive and Negative Scenarios
-- UI and API Validation
+- UI Validation
 - Workflow Testing
 
 **Documentation:** Regression test scenarios and detailed test cases in Excel format.
-
-*Note: Work-related documentation will be shared only after removing confidential information and confirming permission to publish.*
 
 ## Tools
 - Microsoft Excel
