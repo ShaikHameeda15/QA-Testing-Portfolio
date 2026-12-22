@@ -1,145 +1,100 @@
-QA Testing Portfolio
+# QA Testing Portfolio
 
-About Me
+### Software Quality Assurance | Manual Testing | Automation Testing | API Testing
 
-I am a QA Tester with practical exposure to Manual Testing, Automation Testing, Regression Testing, and API Testing. This portfolio showcases my testing knowledge, project documentation, and automation framework development.
+Welcome to my QA Testing Portfolio! This repository showcases my knowledge, practical experience, testing documentation, and automation projects in Software Quality Assurance.
 
-Skills
+---
 
-Manual Testing
+## **About Me**
 
-Functional Testing
+I am a QA professional with hands-on exposure to **Manual Testing, Regression Testing, Automation Testing, and API Testing**. I have experience designing test scenarios, preparing test cases, validating application workflows, identifying defects, and working with automation frameworks.
 
-Regression Testing
+I continuously work on improving my testing skills and building practical knowledge of software quality processes.
 
-Smoke Testing
+## **Technical Skills**
 
-Sanity Testing
+- **Manual Testing:** Functional, Smoke, Sanity, Regression, Retesting
+- **Automation Testing:** Selenium WebDriver
+- **Programming Language:** Java
+- **Testing Framework:** TestNG
+- **Build Tool:** Maven
+- **API Testing:** Postman, REST API validation
+- **Database:** SQL
+- **Defect Tracking:** Jira
+- **Cloud Testing:** LambdaTest
+- **Documentation:** Microsoft Excel
 
-Retesting
+---
 
-API Testing
+## **Projects**
 
-Test Case Design and Execution
+### **1. OrangeHRM – Manual Testing**
 
-Defect Reporting
+**Application:** OrangeHRM  
+**Module:** Claim Management  
+**Project Type:** Practice Project
 
-Selenium WebDriver
+**Testing Activities:**
+- Designed manual test cases for the Claim Management module.
+- Covered positive and negative test scenarios.
+- Validated mandatory fields and input validations.
+- Prepared expected results and test documentation.
 
-Java
+**Documentation:** Excel-based manual test cases.
 
-TestNG
+### **2. Workfall – Regression Testing**
 
-Maven
+**Project Type:** Regression Testing  
+**Project Area:** Application Workflows
 
-SQL
+**Testing Activities:**
+- Prepared detailed test scenarios and test cases.
+- Covered functional and regression testing.
+- Validated UI workflows and application behaviour.
+- Worked on API and backend validation scenarios.
+- Covered positive and negative test conditions.
 
-Jira
+**Documentation:** Regression testing scenarios and detailed test cases.
 
-Projects
+*Work-related documentation will be shared publicly only after confidentiality checks and approval.*
 
-1. Manual Testing – OrangeHRM
+### **3. Selenium Java – Automation Testing Framework**
 
-Module: Claim Management
+**Technologies:** Java | Selenium WebDriver | TestNG | Maven | LambdaTest
 
-Project Type: Manual Testing Practice Project
+**Framework Features:**
+- Reusable BaseTest class for browser setup and teardown.
+- Cross-browser testing configuration.
+- Remote browser execution using LambdaTest.
+- TestNG-based test execution.
+- Organized automation test scripts.
 
-Testing Coverage:
+**GitHub Repository:**  
+[Selenium-Java-101](https://github.com/ShaikHameeda15/Selenium-Java-101)
 
-Functional Testing
+---
 
-Positive and Negative Testing
+## **Tools & Technologies**
 
-Mandatory Field Validation
+| Category | Technologies |
+|---|---|
+| Programming | Java |
+| Automation | Selenium WebDriver |
+| Test Framework | TestNG |
+| Build Management | Maven |
+| Cloud Testing | LambdaTest |
+| API Testing | Postman |
+| Database | SQL |
+| Defect Tracking | Jira |
+| Test Documentation | Microsoft Excel |
 
-Date Validation
+---
 
-Test Case Design
+## **Career Objective**
 
-Documentation: Excel-based manual test cases.
+To contribute to software quality by applying effective testing techniques, continuously developing technical skills, and ensuring reliable application functionality through structured testing practices.
 
-2. Regression Testing – Workfall
+---
 
-Project Type: Regression Testing
-
-Testing Coverage:
-
-Functional and Regression Testing
-
-Workflow Validation
-
-Positive and Negative Scenarios
-
-UI Validation
-
-API Validation
-
-Backend Validation
-
-Documentation: Regression test scenarios and detailed test cases.
-
-Note: Work-related documentation will be published only after removing confidential information and obtaining permission.
-
-3. Automation Testing – Selenium Java Framework
-
-Technologies: Java, Selenium WebDriver, TestNG, Maven, LambdaTest.
-
-Key Features:
-
-Reusable BaseTest class
-
-Cross-browser testing
-
-Remote browser execution
-
-TestNG test execution
-
-Selenium automation scripts
-
-Project Repository: Selenium-Java-101
-
-Tools & Technologies
-
-Category
-
-Tools
-
-Automation
-
-Selenium WebDriver
-
-Programming
-
-Java
-
-Test Framework
-
-TestNG
-
-Build Tool
-
-Maven
-
-Cloud Testing
-
-LambdaTest
-
-API Testing
-
-Postman
-
-Defect Tracking
-
-Jira
-
-Database
-
-SQL
-
-Documentation
-
-Microsoft Excel
-
-Objective
-
-To continuously improve my software testing skills and contribute to delivering reliable, high-quality software through effective testing practices.
+**Thank you for visiting my QA Testing Portfolio!**
