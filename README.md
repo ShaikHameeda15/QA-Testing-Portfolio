@@ -1,24 +1,40 @@
-# OrangeHRM – Manual Testing
+# Manual Testing Portfolio
 
-## Project Overview
-This project contains manual test cases for the OrangeHRM Claim Management module.
+## About This Portfolio
+This repository showcases my manual testing documentation and QA testing experience through practical projects.
 
-## Testing Type
+## Projects
+
+### 1. OrangeHRM – Claim Management
+**Project Type:** Practice Project
+
+**Testing Focus:**
 - Functional Testing
-- Positive Testing
-- Negative Testing
-- Validation Testing
+- Positive and Negative Testing
+- Field Validation
+- Date Validation
 
-## Test Documentation
-The Excel workbook contains:
-- Test Case ID
-- Test Description
-- Test Steps
-- Expected Result
-- Priority
+**Documentation:** OrangeHRM manual test cases in Excel format.
+
+### 2. Workfall – Regression Testing
+**Project Type:** Regression Testing
+
+**Testing Focus:**
+- Regression Testing
+- Functional Testing
+- Positive and Negative Scenarios
+- UI and API Validation
+- Workflow Testing
+
+**Documentation:** Regression test scenarios and detailed test cases in Excel format.
+
+*Note: Work-related documentation will be shared only after removing confidential information and confirming permission to publish.*
 
 ## Tools
-- OrangeHRM Demo Application
 - Microsoft Excel
+- Manual Testing
+- Jira
+- Postman
 
-**Note:** This repository is intended for QA learning and portfolio demonstration.
+## Purpose
+To demonstrate my ability to design, organize, and document test scenarios and test cases for software applications.
